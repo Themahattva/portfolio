@@ -1,0 +1,123 @@
+
+    <!-- Dark Theme Override — injected to force consistent dark theme across all sections -->
+    <style id="dark-theme-override">
+      /* ===== 1. SWAP DESIGN TOKENS ===== */
+      body {
+        --token-6c52689b-2844-43ed-ba14-1d9e767fc7ae: #e0e0e0 !important;
+        --token-be9ea0bc-8552-43c1-9925-5396d8470547: #000000 !important;
+        --token-bedfb557-a1ae-48fb-a49c-99449e810c34: #9e9e9e !important;
+        --token-63e663cb-e7bf-424a-84b8-27ca219c6bd6: #000000 !important;
+        background-color: #000000 !important;
+      }
+
+      /* ===== 2. MAIN PAGE WRAPPER BACKGROUND ===== */
+      .framer-bXvWg.framer-1am48oq {
+        background-color: #000000 !important;
+      }
+
+      /* ===== 3. ALL SECTION BACKGROUNDS ===== */
+      [data-framer-name="Desktop Light"],
+      [data-framer-name="Tablet Light"],
+      [data-framer-name="Phone Light"] {
+        background-color: #000000 !important;
+      }
+
+      /* ===== 4. TEXT COLOR OVERRIDES ===== */
+      p.framer-text,
+      div.framer-text,
+      h1.framer-text,
+      h2.framer-text,
+      h3.framer-text,
+      h4.framer-text,
+      h5.framer-text,
+      h6.framer-text,
+      li.framer-text,
+      ol.framer-text,
+      ul.framer-text,
+      span.framer-text:not([data-text-fill]),
+      code.framer-text,
+      a.framer-text,
+      span.framer-text[data-nested-link] {
+        color: var(--framer-blockquote-text-color, var(--framer-text-color, #e0e0e0)) !important;
+      }
+
+      [data-framer-component-type="Text"] div div span,
+      [data-framer-component-type="Text"] a div span,
+      [data-framer-component-type="Text"] span span span,
+      [data-framer-component-type="Text"] p span span,
+      [data-framer-component-type="Text"] h1 span span,
+      [data-framer-component-type="Text"] h2 span span,
+      [data-framer-component-type="Text"] h3 span span,
+      [data-framer-component-type="Text"] h4 span span,
+      [data-framer-component-type="Text"] h5 span span,
+      [data-framer-component-type="Text"] h6 span span,
+      [data-framer-component-type="Text"] a {
+        color: var(--text-color, #e0e0e0) !important;
+      }
+
+      /* ===== 5. HEADING PRESET OVERRIDES ===== */
+      [data-styles-preset] {
+        --framer-text-color: #e0e0e0 !important;
+      }
+
+      /* ===== 6. INLINE STYLE COLOR OVERRIDES ===== */
+      [style*="rgb(36, 36, 36)"],
+      [style*="rgb(36,36,36)"],
+      [style*="#242424"] {
+        color: #e0e0e0 !important;
+      }
+
+      [style*="background-color: rgb(255, 255, 255)"],
+      [style*="background-color:rgb(255, 255, 255)"],
+      [style*="background-color: rgb(255,255,255)"],
+      [style*="background-color:#fff"],
+      [style*="background-color: #fff"],
+      [style*="background-color: white"],
+      [style*="background-color:white"] {
+        background-color: #000000 !important;
+      }
+
+      /* ===== 7. FORM INPUT STYLING FOR DARK BG ===== */
+      .framer-lib-form-plain-text-input input,
+      .framer-lib-form-plain-text-input textarea,
+      input[data-framer-form-input-type],
+      textarea[data-framer-form-input-type],
+      [data-framer-name] input,
+      [data-framer-name] textarea {
+        color: #e0e0e0 !important;
+        background-color: transparent !important;
+        border-color: #9e9e9e !important;
+        --framer-input-font-color: #e0e0e0 !important;
+      }
+
+      input::placeholder,
+      textarea::placeholder {
+        color: #9e9e9e !important;
+      }
+
+      label {
+        color: #e0e0e0 !important;
+      }
+
+      /* ===== 8. LINK HOVER ===== */
+      a.framer-text:hover,
+      span.framer-text[data-nested-link]:hover {
+        color: #ffffff !important;
+      }
+
+      /* ===== 9. BUTTON / CTA OVERRIDES ===== */
+      [data-framer-name="Default"] [data-framer-component-type="Text"],
+      [data-framer-name="Default"] [data-framer-component-type="Text"] * {
+        color: #e0e0e0 !important;
+      }
+
+      /* ===== 10. MISC CATCH-ALL ===== */
+      [style*="border-color: rgb(36, 36, 36)"],
+      [style*="border-color:rgb(36,36,36)"] {
+        border-color: #e0e0e0 !important;
+      }
+
+      html {
+        background-color: #000000 !important;
+      }
+    </style>
